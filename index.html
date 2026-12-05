@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esha Israr | Software Engineer & Aspiring QA Engineer</title>
+  <meta name="description" content="Portfolio of Esha Israr, a Software Engineering graduate focused on Software Quality Assurance, Java-based automation testing, API testing and manual testing.">
+  <meta name="theme-color" content="#250e2c">
+
+  <!-- Apply saved theme BEFORE first paint (prevents a flash of the wrong theme). Default = light. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#home" class="nav__logo" aria-label="Esha Israr - home">
+        <span class="nav__logo-mark">E</span><span class="nav__logo-text">Esha Israr</span>
+      </a>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">Home</a></li>
+          <li><a href="#about" class="nav__link">About Me</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#experience" class="nav__link">Experience</a></li>
+          <li><a href="#certifications" class="nav__link">Certifications</a></li>
+          <li><a href="#achievements" class="nav__link">Achievements</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HOME / HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+      <span class="float float--1" aria-hidden="true"></span>
+      <span class="float float--2" aria-hidden="true"></span>
+      <span class="float float--3" aria-hidden="true"></span>
+
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="script hero__hello">Hello, I'm</p>
+          <h1 class="hero__name">Esha Israr</h1>
+          <p class="hero__role">Software Engineer <span>|</span> Aspiring QA Engineer</p>
+          <p class="hero__intro">A Software Engineering graduate with an interest in software quality assurance, automation testing, and building reliable software. Through my QA internship at 10Pearls, I gained practical exposure to testing fundamentals, test case documentation, API testing, and automation tools. I enjoy exploring applications, identifying issues, and contributing to software quality through structured testing and continuous learning.</p>
+          <p class="hero__focus" id="hero-focus"><span class="sr-only">Intern @ 10Pearls · Manual testing · Automation testing · API Testing · Java</span><span class="typed" id="typed" aria-hidden="true">Intern @ 10Pearls · Manual testing · Automation testing · API Testing</span></p>
+
+          <div class="hero__buttons">
+            <a href="#projects" class="btn btn--primary">View My Projects</a>
+            <a href="assets/documents/Resume/Esha_Israr_QA_Resume.pdf" class="btn btn--outline" download="Esha_Israr_QA_Resume.pdf" download id="cv-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>Download CV
+            </a>
+            <a href="#contact" class="btn btn--ghost">Let's Connect</a>
+          </div>
+
+          <div class="hero__social">
+            <a class="social" href="https://github.com/EshaIsrarX01" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a>
+                        <a class="social" href="https://www.linkedin.com/in/eshaisrar08" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" data-linkedin>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.54h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.74 2.63 4.74 6.05V21h-4v-5.07c0-1.2-.02-2.76-1.68-2.76-1.69 0-1.95 1.31-1.95 2.67V21h-4z"/></svg>
+            </a>
+            <a class="social" href="mailto:eesha.israr08@gmail.com" aria-label="Send an email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__arch">
+            <img src="assets/images/avatars/avatar-1.webp" alt="Illustrated avatar of Esha wearing a pink hijab, beige cardigan and white sneakers" width="436" height="1179" fetchpriority="high">
+          </div>
+          <div class="hero__tag hero__tag--1">Testing</div>
+          <div class="hero__tag hero__tag--2">Selenium</div>
+          <div class="hero__tag hero__tag--3">API Testing</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--about" id="about">
+      <div class="container about__grid">
+        <div class="about__visual reveal">
+          <div class="about__frame">
+            <img src="assets/images/avatars/avatar-2.webp" alt="Illustrated avatar of Esha holding a tablet, wearing an olive abaya and carrying a bag" width="447" height="1186" loading="lazy">
+          </div>
+        </div>
+
+        <div class="about__content">
+          <p class="script eyebrow reveal">a little about me</p>
+          <h2 class="section__title reveal">About Me</h2>
+          <div class="about__text reveal">
+            <p>I'm a Software Engineering graduate from Jinnah University for Women with a growing interest in Software Quality Assurance and software development.</p>
+            <p>My interest in QA comes from wanting to understand how applications behave beyond their expected functionality. I enjoy exploring different user scenarios, writing test cases, checking application responses, and identifying issues that could affect the user experience.</p>
+            <p>Through university projects, structured training, and independent practice, I've explored manual testing, automation testing, API testing, and database concepts. I enjoy working with Java, have an understanding of Python fundamentals, and continue to build my technical knowledge through practical projects.</p>
+            <p>I believe good software should not only perform its intended tasks but also be reliable, consistent, and easy to use. I'm looking forward to applying what I've learned, gaining industry experience, and continuing to grow as a software professional.</p>
+          </div>
+
+          <dl class="about__info reveal">
+            <div><dt>Degree</dt><dd>BS Software Engineering</dd></div>
+            <div><dt>University</dt><dd>Jinnah University for Women</dd></div>
+            <div><dt>Study Period</dt><dd>2022&ndash;2025</dd></div>
+            <div><dt>CGPA</dt><dd>3.6/4.0</dd></div>
+            <div><dt>Career Interest</dt><dd>Software Quality Assurance</dd></div>
+            <div><dt>Programming</dt><dd>Java, Python Fundamentals</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--skills" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script eyebrow">what I work with</p>
+          <h2 class="section__title">Technical Skills</h2>
+          <p class="section__sub">A collection of technologies, tools, and concepts I've explored through university coursework, structured training, and hands-on projects.</p>
+        </header>
+
+        <div class="skills__grid">
+          <article class="skill-card skill-card--a reveal">
+            <h3>Automation Testing</h3>
+            <ul class="chips">
+              <li class="chip">Selenium WebDriver</li>
+              <li class="chip">TestNG</li>
+              <li class="chip">Maven</li>
+              <li class="chip">Cypress</li>
+              <li class="chip">Page Object Model (POM)</li>
+            </ul>
+          </article>
+          <article class="skill-card skill-card--m reveal">
+            <h3>Manual Software Testing</h3>
+            <ul class="chips">
+              <li class="chip">Functional Testing</li>
+              <li class="chip">Regression Testing</li>
+              <li class="chip">Exploratory Testing</li>
+              <li class="chip">Test Planning</li>
+              <li class="chip">Test Case Design</li>
+              <li class="chip">Test Execution</li>
+              <li class="chip">Bug Reporting</li>
+              <li class="chip">Defect Tracking</li>
+              <li class="chip">Equivalence Partitioning</li>
+              <li class="chip">Boundary Value Analysis</li>
+              <li class="chip">Positive &amp; Negative Testing</li>
+            </ul>
+          </article>
+          <article class="skill-card skill-card--api reveal">
+            <h3>API Testing</h3>
+            <ul class="chips">
+              <li class="chip">Postman</li>
+              <li class="chip">REST API Testing</li>
+              <li class="chip">API Request &amp; Response Validation</li>
+              <li class="chip">Apache JMeter</li>
+              <li class="chip">HTTP Methods &amp; Status Codes</li>
+            </ul>
+          </article>
+          <article class="skill-card skill-card--p reveal">
+            <h3>Programming &amp; Development</h3>
+            <ul class="chips">
+              <li class="chip">Java</li>
+              <li class="chip">Object-Oriented Programming</li>
+              <li class="chip">Python Fundamentals</li>
+              <li class="chip">JavaScript Fundamentals</li>
+              <li class="chip">HTML</li>
+              <li class="chip">CSS</li>
+            </ul>
+          </article>
+          <article class="skill-card skill-card--d reveal">
+            <h3>Database</h3>
+            <ul class="chips">
+              <li class="chip">SQL</li>
+              <li class="chip">Database Fundamentals</li>
+              <li class="chip">Relational Database Concepts</li>
+              <li class="chip">Database Testing Concepts</li>
+            </ul>
+          </article>
+          <article class="skill-card skill-card--t reveal">
+            <h3>Tools &amp; Methodologies</h3>
+            <ul class="chips">
+              <li class="chip">Git</li>
+              <li class="chip">GitHub</li>
+              <li class="chip">IntelliJ IDEA</li>
+              <li class="chip">Agile</li>
+              <li class="chip">Scrum</li>
+              <li class="chip">Test Management</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--projects" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script eyebrow">things I've tested</p>
+          <h2 class="section__title">Projects</h2>
+          <p class="section__sub">Testing has given me the opportunity to look at applications from different perspectives: how features behave, how users interact with them, and what happens when things don't go as expected.</p>
+          <p class="section__sub section__sub--2">These projects reflect my practical learning in manual testing, web automation, and API testing. They include test planning, test case design, execution, defect reporting, and working with different testing tools.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter is-active" type="button" data-filter="all">All Projects</button>
+          <button class="filter" type="button" data-filter="Manual Testing">Manual Testing</button>
+          <button class="filter" type="button" data-filter="Automation Testing">Automation Testing</button>
+          <button class="filter" type="button" data-filter="API Testing">API Testing</button>
+          <button class="filter" type="button" data-filter="Performance Testing">Performance Testing</button>
+        </div>
+
+        <div class="projects__grid" id="projects-grid">
+
+          <article class="project reveal project--featured" data-category="Manual Testing">
+            <div class="project__media project__media--manual" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2M9 5h6M9 13l2 2 4-4"/></svg>
+              <span class="project__badge">Featured</span>
+            </div>
+            <div class="project__body">
+              <span class="project__cat">Manual Testing</span>
+              <h3>SauceDemo Manual Testing</h3>
+              <p>A manual functional and regression testing project involving test planning, test case design, test execution, defect reporting and test summary documentation.</p>
+              <ul class="tags"><li>Test Planning</li><li>Test Cases</li><li>Bug Reporting</li><li>Regression</li></ul>
+              <a class="btn btn--small" href="https://github.com/EshaIsrarX01/saucedemo-manual-testing" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project reveal project--featured" data-category="Automation Testing">
+            <div class="project__media project__media--auto" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>
+              <span class="project__badge">Featured</span>
+            </div>
+            <div class="project__body">
+              <span class="project__cat">Automation Testing</span>
+              <h3>SauceDemo Automation Testing</h3>
+              <p>An automation testing project for the SauceDemo e-commerce application, focusing on automating application workflows and validating functionality.</p>
+              <ul class="tags"><li>Automation</li><li>E-commerce</li><li>Functional Validation</li></ul>
+              <a class="btn btn--small" href="https://github.com/EshaIsrarX01/saucedemo-automation-testing" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="API Testing">
+            <div class="project__media project__media--api" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 8h10M7 12h6M7 16h8M4 4h16v16H4z"/></svg>
+            </div>
+            <div class="project__body">
+              <span class="project__cat">API Testing</span>
+              <h3>Restful Booker API Testing</h3>
+              <p>An API testing project focused on testing RESTful Booker endpoints and exploring API request and response validation.</p>
+              <ul class="tags"><li>REST</li><li>Requests &amp; Responses</li><li>Validation</li></ul>
+              <a class="btn btn--small" href="https://github.com/EshaIsrarX01/restful-booker-api-testing" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="Automation Testing">
+            <div class="project__media project__media--auto" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <div class="project__body">
+              <span class="project__cat">Automation Testing</span>
+              <h3>Cypress Automation Testing</h3>
+              <p>A Cypress-based web automation testing project demonstrating automated testing of web application functionality.</p>
+              <ul class="tags"><li>Cypress</li><li>Web Automation</li></ul>
+              <a class="btn btn--small" href="https://github.com/EshaIsrarX01/Automation-Testing-with-Cypress" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="Performance Testing">
+            <div class="project__media project__media--perf" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 4 8-9M15 6h5v5"/></svg>
+            </div>
+            <div class="project__body">
+              <span class="project__cat">Performance Testing</span>
+              <h3>API Testing with JMeter</h3>
+              <p>A practical project exploring API testing and performance testing using Apache JMeter.</p>
+              <ul class="tags"><li>Apache JMeter</li><li>API</li><li>Performance</li></ul>
+              <a class="btn btn--small" href="https://github.com/EshaIsrarX01/API-Testing-with-JMeter" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="API Testing">
+            <div class="project__media project__media--api" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 12h6l2-6 3 12 2-6h3"/></svg>
+            </div>
+            <div class="project__body">
+              <span class="project__cat">API Testing</span>
+              <h3>Postman API Testing Assignment</h3>
+              <p>A collection of API testing exercises using Postman to explore API requests, responses and validation.</p>
+              <ul class="tags"><li>Postman</li><li>Requests &amp; Responses</li><li>Validation</li></ul>
+              <a class="btn btn--small" href="https://github.com/EshaIsrarX01/Postman-API-Testing-Assignment" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="Automation Testing">
+            <div class="project__media project__media--auto" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 10.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6M10 20a1 1 0 1 0 0-.01M17 20a1 1 0 1 0 0-.01"/></svg>
+            </div>
+            <div class="project__body">
+              <span class="project__cat">Automation Testing</span>
+              <h3>Daraz Automation Using Selenium</h3>
+              <p>A Selenium-based web automation project focused on testing workflows on the Daraz website.</p>
+              <ul class="tags"><li>Selenium</li><li>Web Automation</li></ul>
+              <a class="btn btn--small" href="https://github.com/EshaIsrarX01/DarazAutomationUsingSelinium" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>View on GitHub</a>
+            </div>
+          </article>
+
+        </div>
+        <p class="projects__more reveal">Explore more of my testing practice and projects on <a href="https://github.com/EshaIsrarX01" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+      </div>
+    </section>
+
+    <!-- ============ THINGS I'VE BUILT ============ -->
+    <section class="section section--built" id="built">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script eyebrow">from the classroom</p>
+          <h2 class="section__title">Things I've Built</h2>
+          <p class="section__sub">My university projects gave me the opportunity to explore different areas of software engineering, from web application development and database design to artificial intelligence and hardware-based solutions. Each project introduced me to a different set of challenges and helped me put classroom concepts into practice.</p>
+        </header>
+        <!-- Cards are generated from the BUILT_PROJECTS array in js/script.js -->
+        <div class="built__grid" id="built-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--experience" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script eyebrow">where I've learned</p>
+          <h2 class="section__title">Experience</h2>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="pill">QA Intern</span>
+                <span class="timeline__date">2025</span>
+              </div>
+              <h3>QA Intern &ndash; 10Pearls</h3>
+              <p class="timeline__program">Shine Internship Program &middot; 5th Cohort</p>
+              <p>My internship with 10Pearls introduced me to structured Software Quality Assurance practices and the tools used across different areas of testing.</p>
+              <p>Through training sessions and practical assignments, I explored QA fundamentals, API testing, test case management, and automation testing. I gained foundational experience with tools such as Postman, JMeter, Testworthy, Cypress, and Selenium WebDriver with TestNG.</p>
+              <p>The experience helped me understand how testing fits into the software development process and gave me a foundation to continue practising through independent projects.</p>
+              <h4>Training Areas</h4>
+              <ul class="chips chips--soft">
+                <li class="chip">QA Fundamentals</li>
+                <li class="chip">API Testing with Postman</li>
+                <li class="chip">API Testing with JMeter</li>
+                <li class="chip">Test Case Management with Testworthy</li>
+                <li class="chip">Cypress</li>
+                <li class="chip">Selenium WebDriver &amp; TestNG</li>
+              </ul>
+              <!-- Filled from EXPERIENCE_CERTIFICATE in js/script.js; stays hidden until the image exists -->
+              <div class="exp-cert" id="exp-cert" hidden>
+                <h4>Certificate</h4>
+                <div id="exp-cert-slot"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section section--certs" id="certifications">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script eyebrow">proof of learning</p>
+          <h2 class="section__title">Certifications</h2>
+          <p class="section__sub">Certificates from training programs and courses that have supported my learning in software testing and related technical areas.</p>
+        </header>
+        <!-- Featured QA certificates: cards are generated from the CERTIFICATES array in js/script.js -->
+        <div class="cert-feature" id="cert-feature">
+          <div class="cert-feature__head">
+            <div>
+              <h3 class="cert-feature__title">Software Quality Assurance &amp; Testing</h3>
+              <p class="cert-feature__desc">Training certificates covering QA fundamentals, API testing, test case management and test automation with Cypress and Selenium.</p>
+            </div>
+            <div class="cert-nav" id="cert-nav" role="group" aria-label="Scroll through QA certificates">
+              <button class="cert-nav__btn" id="cert-prev" type="button" aria-label="Previous certificates" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button class="cert-nav__btn" id="cert-next" type="button" aria-label="Next certificates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <div class="cert-track" id="cert-track" role="region" aria-roledescription="carousel" aria-label="Software Quality Assurance and Testing certificates"></div>
+          <div class="cert-foot">
+            <a class="btn btn--primary" href="certifications.html">View All Certifications <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <p class="gallery__empty" id="cert-empty" hidden>Certificates will appear here soon.</p>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section section--achievements" id="achievements">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script eyebrow">beyond the classroom</p>
+          <h2 class="section__title">Achievements</h2>
+          <p class="section__sub">My university journey has included opportunities to take on responsibilities, work with teams, present projects, and participate in academic events. These experiences have helped me grow beyond the classroom.</p>
+        </header>
+
+        <div class="achv-groups"><div class="achv-group reveal"><h3>Leadership &amp; University Involvement</h3><ul class="achv-list"><li><div class="achv-row"><strong>JTECH Video Team</strong><span>Head of Video Editing &ndash; 2024 &middot; Senior Head of Video Editing &ndash; 2025</span></div><p class="achv-desc">Contributed to the university's event video team and took on leadership responsibilities across two consecutive years.</p><p class="achv-desc"><b>Recognition:</b> Awards of Appreciation &ndash; JTECH 2024 and JTECH 2025</p></li></ul></div><div class="achv-group reveal"><h3>Presentations &amp; Recognition</h3><ul class="achv-list"><li><div class="achv-row"><strong>ICYDD &ndash; Oral Presenter Award</strong></div><p class="achv-desc">Received an Oral Presenter Award at the International Conference on Cybersecurity and Digital Defense.</p></li><li><div class="achv-row"><strong>IBRAS 2026 &ndash; Poster Presenter</strong></div><p class="achv-desc">Presented a research poster at the 6th International Conference on Biological Research and Applied Science, held at Jinnah University for Women from January 20&ndash;22, 2026.</p></li><li><div class="achv-row"><strong>JTECH 2026 &ndash; Team Masar-Al-Shifa</strong></div><p class="achv-desc">Received an Award of Appreciation as part of the Masar-Al-Shifa team at JTECH 2026, held on February 6&ndash;7, 2026.</p></li><li><div class="achv-row"><strong>ITCN ASIA &ndash; Final Year Project Presentation</strong></div><p class="achv-desc">Presented the Masar-Al-Shifa final year project at ITCN ASIA.</p></li></ul></div><div class="achv-group reveal"><h3>Research &amp; Innovation</h3><ul class="achv-list"><li><div class="achv-row"><strong>Hackathon Participation</strong></div><p class="achv-desc">Reached the final stage of a university hackathon.</p></li><li><div class="achv-row"><strong>AI in Cybersecurity Research</strong></div><p class="achv-desc">Participated in an AI in Cybersecurity research project focused on the Shield topic.</p></li></ul></div></div>
+
+        <div class="filters filters--dark" id="achv-filters" role="group" aria-label="Filter achievements" hidden></div>
+        <div class="gallery gallery--achv" id="achv-gallery" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__text reveal">
+          <p class="script eyebrow">say hello</p>
+          <h2 class="section__title">Let's Connect</h2>
+          <p>I'm always interested in connecting with professionals, exploring opportunities and learning from people in the software testing community.</p>
+
+          <ul class="contact__list">
+            <li><span>Email</span><a href="mailto:eesha.israr08@gmail.com">eesha.israr08@gmail.com</a></li>
+            <li><span>GitHub</span><a href="https://github.com/EshaIsrarX01" target="_blank" rel="noopener noreferrer">github.com/EshaIsrarX01</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/eshaisrar08" target="_blank" rel="noopener noreferrer" data-linkedin>linkedin.com/in/eshaisrar08</a></li>
+          </ul>
+
+          <div class="contact__buttons">
+            <a class="btn btn--light" href="mailto:eesha.israr08@gmail.com">Email Me</a>
+            <a class="btn btn--glass" href="https://github.com/EshaIsrarX01" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn--glass" href="https://www.linkedin.com/in/eshaisrar08" target="_blank" rel="noopener noreferrer" data-linkedin>LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- Opens the visitor's own email app with the message pre-filled (works on static GitHub Pages). -->
+        <form class="contact__form reveal" id="contact-form" novalidate>
+          <h3>Send a message</h3>
+          <label>Your name<input type="text" id="cf-name" required autocomplete="name"></label>
+          <label>Your email<input type="email" id="cf-email" required autocomplete="email"></label>
+          <label>Message<textarea id="cf-message" rows="5" required></textarea></label>
+          <button class="btn btn--primary" type="submit">Open in my email app</button>
+          <p class="form__note" id="cf-note">This opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year">2026</span> Esha Israr. All rights reserved.</p>
+      <p class="script">Quality is everyone's job.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Scroll to top" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Previous image" hidden>&#8249;</button>
+    <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Next image" hidden>&#8250;</button>
+    <figure class="lightbox__fig">
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-cap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
